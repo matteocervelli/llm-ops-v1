@@ -3,7 +3,7 @@ name = "llm-ops-v1"
 version = "0.1.0"
 description = "Reference LLM Ops scaffold for the LLM Ops v1 live session."
 readme = "README.md"
-requires-python = ">=3.15,<3.16"
+requires-python = ">=3.12,<3.13"
 license = "MIT"
 authors = [
   { name = "Matteo Cervelli" },
